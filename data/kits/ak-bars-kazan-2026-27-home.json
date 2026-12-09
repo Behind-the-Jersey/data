@@ -82,21 +82,6 @@
           "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
         }
       }
-    },
-    {
-      "sponsorId": "olimpbet",
-      "placement": "partner",
-      "source": {
-        "name": "HC Ak Bars official site: live sponsor data (api.ak-bars.ru/portal/settings)",
-        "date": "2026-10-03",
-        "url": "https://api.ak-bars.ru/portal/settings?club_id=2",
-        "quote": "\"type\":\"\",\"link\":\"https://www.olimp.bet/\"",
-        "note": "JSON driving the club site's sponsor/partner strip for 2026/27 lists olimp.bet among partners (the same array also links to the VHL and the Russian hockey federation). No jersey placement sourced.",
-        "checked": {
-          "on": "2026-10-03",
-          "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
-        }
-      }
     }
   ],
   "sponsorsComplete": false,
