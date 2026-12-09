@@ -24,9 +24,19 @@
       "url": "https://puighitechparts.es/en/motoplastic-puig/nuestra-historia",
       "quote": "the brothers Josep and Jaume Puig founded the company",
       "checked": {
-        "on": "2026-10-03",
-        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          "on": "2026-10-03",
+          "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
       }
-    }
-  ]
-}
+      },
+      {
+      "name": "Puig Hi-Tech Parts - Legal advice / aviso-legal (site ownership: Motoplastic S.A., Granollers)",
+      "date": "2026",
+      "url": "https://puighitechparts.es/en/aviso-legal-eu",
+      "quote": "is owned by Motoplastic S.A, with CIF A58282492 and registered office at Passeig de la Ribera, 29, C.P 08403, Granollers",
+      "checked": {
+          "on": "2026-12-09",
+          "by": "btj-pipeline (Hermes, model glm-5.3-flash-uncensored-fp8)"
+      }
+      }
+      ]
+      }
