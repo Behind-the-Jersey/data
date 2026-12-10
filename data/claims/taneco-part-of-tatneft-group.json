@@ -1,0 +1,46 @@
+{
+  "id": "taneco-part-of-tatneft-group",
+  "kind": "ownership",
+  "ownerIds": [
+    "taneco",
+    "tatneft"
+  ],
+  "text": "TANECO is a company of the Tatneft Group: TANECO's own website describes the company as working to strengthen the Tatneft Group's competitive positions, and Tatneft's official list of group divisions and companies includes AO TANECO.",
+  "short": "TANECO is Tatneft Group's refining company.",
+  "source": {
+    "name": "AO TANECO: official site",
+    "date": "2026",
+    "url": "https://taneco.tatneft.ru/",
+    "quote": "АО «ТАНЕКО» – социально ориентированное динамично развивающееся предприятие, нацеленное на усиление долгосрочных конкурентных позиций Группы компаний «Татнефть»",
+    "note": "Russian: 'AO TANECO is a ... company aimed at strengthening the long-term competitive positions of the Tatneft Group of companies.' Site footer: © ПАО «Татнефть».",
+    "checked": {
+      "on": "2026-10-03",
+      "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+    }
+  },
+  "additionalSources": [
+    {
+      "name": "PJSC TATNEFT: Сайты подразделений и компаний (sites of divisions and group companies)",
+      "date": "2026",
+      "url": "https://old.tatneft.ru/o-kompanii/predpriyatiya-gruppi-tatneft/?lang=ru",
+      "quote": "АО «ТАНЕКО» taneco.tatneft.ru",
+      "note": "Tatneft's official list of group divisions and companies includes AO TANECO.",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      }
+    },
+    {
+      "name": "TAdviser: Компания «Татнефть» (independent IT-market encyclopedia, March 2026 item)",
+      "date": "2026-03",
+      "url": "https://www.tadviser.ru/index.php/%D0%9A%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F:%D0%A2%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C",
+      "checked": {
+        "on": "2026-12-09",
+        "by": "btj-pipeline (Hermes, model glm-5.3-flash-uncensored-fp8)"
+      },
+      "quote": "Танеко (Taneco)",
+      "note": "Russian: TAdviser's Tatneft company profile lists 'Танеко (Taneco)' in its Активы (assets) of the Tatneft Group — an off-Tatneft independent publisher closing the single-source gap flagged in review (2026-12-09)."
+    }
+  ],
+  "reviewed": false
+}
