@@ -3,15 +3,16 @@
   "name": "Apple TV",
   "ownerId": "apple-inc",
   "ownership": "owned",
-  "tier": "none",
-  "status": "rated",
-  "verdict": "Apple Inc. is a Nasdaq-listed US company; its 2026 proxy statement lists The Vanguard Group (9.63%) and BlackRock, Inc. (7.10%) as its only holders above 5%. Nothing found.",
+  "tier": "unrated",
+  "status": "unrated",
+  "verdict": null,
   "claimIds": [
     "apple-inc-record",
-    "apple-inc-shareholders-2026"
+    "apple-inc-shareholders",
+    "apple-uyghur-labour-transfers-2025"
   ],
   "aliases": [
     "Apple TV+"
   ],
-  "note": "League-wide sleeve-patch sponsor of MLS; the patch sits on the left sleeve of every club's first-team kit. No state or state fund in the chain, and no court, regulator, UN-body or major-NGO human-rights finding against Apple Inc. itself found (searched 4 Oct 2026)."
+  "note": "League-wide sleeve-patch sponsor of MLS; the patch sits on the left sleeve of every club's first-team kit. Apple Inc. is Nasdaq-listed; its 2026 proxy lists Vanguard (9.63%) and BlackRock (7.10%) as the only holders above 5% (claim apple-inc-shareholders); no state in the chain. Record lead: the May 2025 TBIJ/NYT/Der Spiegel investigation ties 'from Apple to Volkswagen' to factories using transferred Uyghur workers (claim apple-uyghur-labour-transfers-2025, with Apple's response recorded there); the same investigation named Midea, whose sponsor record is rated none under this dataset's method, while Dongfeng's comparable record claim is held for maintainer review. Maintainer decision needed on whether the Apple record claim supports concern."
 }
