@@ -4,16 +4,16 @@
   "ownerIds": [
     "yellow-hat-ltd"
   ],
-  "text": "Yellow Hat Ltd.'s top-10 shareholders as of 31 March 2026 are led by Kouei Kikaku Co. ((株)幸栄企画, 14.67%), a Japan-Up trust at Intertrust Trustees Cayman (standing proxy Mizuho Bank, 9.68%), The Master Trust Bank of Japan (Trust Account, 9.23%), the Yellow Hat Kyowa-kai association (6.43%) and a second Japan-Up trust (standing proxy Tachibana Securities, 4.67%).",
-  "short": "Yellow Hat's top-10 holders as of 31 March 2026: Kouei Kikaku 14.67%, Japan-Up trust 9.68%, Master Trust 9.23%.",
+  "text": "Yellow Hat Ltd.'s top-10 shareholders as of 30 September 2026 are led by Kouei Kikaku Co. (15.01%), The Master Trust Bank of Japan (Trust Account, 9.19%), two Japan-Up trusts held at Intertrust Trustees (Cayman) with Tachibana Securities as standing proxy (7.83% and 4.18%), the Yellow Hat Kyowa-kai association (6.70%), Custody Bank of Japan (Trust Account, 3.19%), Koichiro Kagiyama (1.88%), JP Morgan Securities (1.71%), Sumitomo Rubber Industries (1.49%) and Yokohama Rubber (1.42%).",
+  "short": "Yellow Hat's top-10 holders as of 30 September 2026: Kouei Kikaku 15.01%, Master Trust 9.19%, Japan-Up trusts 7.83% and 4.18%.",
   "source": {
-    "name": "イエローハット: 株式の状況（大株主（上位10名）, 2026年3月31日現在）",
-    "date": "2026-03-31",
+    "name": "Yellow Hat: Shareholder Status (Top 10 Major Shareholders, as of September 30, 2026)",
+    "date": "2026-09-30",
     "url": "https://www.yellowhat.jp/corp/ir/status.html",
-    "quote": "(株)幸栄企画 12,549 14.67",
+    "quote": "(株)幸栄企画 12,549 15.01",
     "checked": {
-      "on": "2026-10-01",
-      "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      "on": "2026-12-11",
+      "by": "Spawn (Hermes, mac mini)"
     }
   },
   "reviewed": false
