@@ -1,0 +1,20 @@
+{
+ "id": "showa-sangyo-shareholders",
+ "kind": "ownership",
+ "ownerIds": [
+  "showa-sangyo"
+ ],
+ "text": "Showa Sangyo Co., Ltd.'s major shareholders as of 30 September 2026 are ITOCHU Corporation (7.1%), The Master Trust Bank of Japan (Trust Account, 7.0%) and Mitsui & Co., Ltd. (4.8%), followed by its business-partner shareholding association, Yuasa Funashoku, Cargill Japan, its employee shareholding association, Chiba Bank, a Mizuho retirement-benefit trust and Marubeni, all under 4%.",
+ "short": "Showa Sangyo's top holders as of 30 September 2026: ITOCHU 7.1%, Master Trust 7.0%, Mitsui & Co. 4.8%.",
+ "source": {
+  "name": "昭和産業: 株主の状況（大株主の状況, 2026年9月30日現在）",
+  "date": "2026-09-30",
+  "url": "https://www.showa-sangyo.co.jp/corporate/ir/stock/shareholders/",
+  "quote": "伊藤忠商事株式会社 2,290 7.1 日本マスタートラスト信託銀行株式会社（信託口） 2,251 7.0 三井物産株式会社 1,540 4.8",
+  "checked": {
+   "on": "2026-12-11",
+   "by": "Spawn (Hermes, mac mini)"
+  }
+ },
+ "reviewed": false
+}
