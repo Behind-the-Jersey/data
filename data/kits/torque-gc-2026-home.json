@@ -39,32 +39,22 @@
       }
     },
     {
-      "sponsorId": "night-dragon",
-      "placement": "partner",
-      "source": {
-        "name": "LIV Golf - Torque GC team page",
-        "date": "2026-10-03",
-        "url": "https://www.livgolf.com/torque-gc",
-        "note": "Night Dragon's logo sits in the partner rail at the bottom of the team page, linking to nightdragon.com; the partner logos are images, so there is no quotable text. Opened 2026-10-03."
-      }
-    },
-    {
-      "sponsorId": "new-era",
-      "placement": "partner",
-      "source": {
-        "name": "LIV Golf: New Era Cap and LIV Golf announce multi-year partnership",
-        "date": "2024",
-        "url": "https://www.livgolf.com/news/new-era-cap-and-liv-golf-announce-multi-year-partnership",
-        "quote": "LIV Golf and New Era Cap, the iconic sports and lifestyle brand, today announced a multi-year partnership in which New Era Cap will become the Official Cap of the LIV Golf League.",
-        "note": "The page dates the article only as '29 months ago'; the league-wide deal was reported in April 2024. New Era's logo still appears on every 2026 team page, including Torque GC's (opened 2026-10-03).",
-        "checked": {
-          "on": "2026-10-03",
-          "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+        "sponsorId": "new-era",
+        "placement": "partner",
+        "source": {
+            "name": "LIV Golf: New Era Cap and LIV Golf announce multi-year partnership (Wayback capture of livgolf.com)",
+            "date": "2024-04-16",
+            "url": "https://web.archive.org/web/20240815121636/https://www.livgolf.com/news/new-era-cap-and-liv-golf-announce-multi-year-partnership",
+            "quote": "LIV Golf and New Era Cap, the iconic sports and lifestyle brand, today announced a multi-year partnership in which New Era Cap will become the Official Cap of the LIV Golf League.",
+            "note": "Original livgolf.com URL now returns 404; capture of 2024-08-15 carries the full announcement. The capture dates the article Apr 16 2024. New Era's logo still appears on every 2026 LIV Golf team page (opened 2026-10-03).",
+            "checked": {
+                "on": "2026-12-18",
+                "by": "Spawn (Hermes, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+            }
         }
-      }
     }
   ],
   "sponsorsComplete": false,
-  "summary": "Team partners 2026: PING, Akron, Night Dragon, New Era. Captain: Joaquin Niemann.",
+  "summary": "Team partners 2026: PING, Akron, New Era. Captain: Joaquin Niemann. Night Dragon partnership removed 2026-12-18 (source page gone, no archived text — see PR #1094).",
   "change": null
 }
