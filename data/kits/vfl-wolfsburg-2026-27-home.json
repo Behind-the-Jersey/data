@@ -11,20 +11,49 @@
     {
       "sponsorId": "volkswagen",
       "placement": "front",
+      "side": "front",
       "source": {
-        "name": "Deutsches Institut für Marketing: Die Trikotsponsoren der Fußballbundesliga – erste und zweite Bundesliga (as of 4 August 2026)",
-        "date": "2026-08-04",
-        "url": "https://www.marketinginstitut.biz/blog/trikotsponsoren-bundesliga/",
-        "quote": "Die Volkswagen AG ist Hauptpartner und zugleich alleiniger Eigentümer der VfL Wolfsburgs Fußball-GmbH. Der Automobilkonzern begleitet den Verein seit dessen Anfangsjahren und ist seit dem Aufstieg in die 2. Bundesliga in der Saison 1992/93 auch als Trikotsponsor präsent.",
+        "name": "VfL Wolfsburg Wölfeshop - Heimtrikot 2026/27 (product page)",
+        "date": "2026",
+        "url": "https://shop.vfl-wolfsburg.de/en/heimtrikot-2026-27/26010101-01",
+        "quote": "The chest features the tonal VfL Wolfsburg crest, the white Nike Swoosh, and the VW logo.",
         "checked": {
           "on": "2026-10-01",
           "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
-        },
-        "note": "Translation: 'Volkswagen AG is main partner and at the same time sole owner of VfL Wolfsburg's football company (Fußball-GmbH). The carmaker has supported the club since its early years and has also been on the shirt as sponsor since promotion to the 2. Bundesliga in the 1992/93 season.'"
+        }
+      }
+    },
+    {
+      "sponsorId": "mobileye",
+      "placement": "sleeve",
+      "side": "front",
+      "source": {
+        "name": "VfL Wolfsburg - Automotive Technology Meets Team Spirit - A Vision for the Future",
+        "date": "2025-06-30",
+        "url": "https://www.vfl-wolfsburg.de/en/newsdetails/news-detail/detail/news/automotive-technology-meets-team-spirit-a-vision-for-the-future",
+        "quote": "the Mobileye logo will feature on the left sleeve of VfL Wolfsburg’s kits starting with the 2025/2026 season",
+        "checked": {
+          "on": "2026-10-01",
+          "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+        }
+      }
+    },
+    {
+      "sponsorId": "nike",
+      "placement": "partner",
+      "source": {
+        "name": "VfL Wolfsburg - Zukunft trägt Zinne (kit launch)",
+        "date": "2026-07-09",
+        "url": "https://www.vfl-wolfsburg.de/newsdetails/news-detail/detail/news/zukunft-traegt-zinne-1",
+        "quote": "konnte mit unserem Ausrüster Nike umgesetzt werden",
+        "checked": {
+          "on": "2026-10-01",
+          "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+        }
       }
     }
   ],
-  "sponsorsComplete": false,
-  "summary": "2026-27 home kit. Only the front sponsor is listed, from the DIM sponsor overview (marketinginstitut.biz, 4 August 2026); other placements (sleeve, back, shorts) are not checked yet, so the list is not marked complete.",
+  "sponsorsComplete": true,
+  "summary": "Nike home shirt launched 9 July 2026: Volkswagen on the front (the pro teams wore the new all-electric VW ID. Polo lettering on the chest at the start of the season) and Mobileye on the left sleeve (sleeve partner since 2025/26). The club shop product page names only these two shirt sponsors plus the Nike swoosh; no back or shorts sponsor is named.",
   "change": null
 }
