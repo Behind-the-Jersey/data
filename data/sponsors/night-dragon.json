@@ -1,12 +1,17 @@
 {
   "id": "night-dragon",
   "name": "Night Dragon",
-  "ownerId": null,
-  "ownership": null,
-  "tier": "unrated",
-  "status": "unrated",
-  "verdict": null,
-  "claimIds": [],
-  "aliases": [],
-  "note": "Torque GC partner; logo links to nightdragon.com (fetched 2026-09-25)."
+  "ownerId": "dewalt-david",
+  "ownership": "owned",
+  "tier": "none",
+  "status": "rated",
+  "verdict": "NightDragon Management Company, LLC is 50–75% owned by founder and CEO David DeWalt (SEC Form ADV). Nothing found.",
+  "claimIds": [
+    "nightdragon-dewalt-ownership"
+  ],
+  "aliases": [
+    "NightDragon",
+    "NightDragon Management Company, LLC"
+  ],
+  "note": "San Francisco venture capital and advisory firm. A Torque GC (LIV Golf) partnership was reported in February 2025, but its only script-verifiable source (the livgolf.com/torque-gc team page) is now gone with no archived text, so the partnership is UNSOURCED and was removed from the Torque GC 2026 kit record (PR #1094); restore it if a verifiable source reappears."
 }
