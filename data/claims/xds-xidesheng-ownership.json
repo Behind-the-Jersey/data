@@ -19,14 +19,15 @@
   },
   "additionalSources": [
     {
-      "name": "XDS / X-LAB official site — A Championship Track Record",
+      "name": "XDS / X-LAB official site — A Championship Track Record (Wayback capture 2026-12-05)",
       "date": "2026-10-01",
-      "url": "https://xds.co/",
+      "url": "https://web.archive.org/web/20261205145247/https://xds.co/",
       "quote": "XDS is the official sponsor of the XDS Astana Team in the WorldTour. Built for power, precision, and pure speed, X-LAB bikes help world-class athletes go beyond what was once the limit, finish line after finish line.",
       "checked": {
-        "on": "2026-12-17",
-        "by": "Spawn (Hermes cron, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
-      }
+        "on": "2026-12-19",
+        "by": "Spawn (Hermes, model glm-5.3-flash-uncensored-fp8, run by @BigBossRabbit)"
+      },
+      "note": "Live xds.co now serves a JavaScript connection challenge that hides the text from scripts; the same quote verified verbatim on the Wayback capture. Original: https://xds.co/."
     }
   ],
   "reviewed": false
