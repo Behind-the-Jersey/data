@@ -18,5 +18,17 @@
       "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
     }
   },
+  "additionalSources": [
+    {
+      "name": "Prosports.kz — Частный фонд управляет госбюджетом в спорте",
+      "date": "2019-08-02",
+      "url": "https://prosports.kz/news/407238-ch-etnii-fond-upr-vlja-t-goebjudzh-tom-v-eport/",
+      "quote": "Нацкомпания «Самрук Казына» направляла денежные средства в Фонд поддержки индустрии туризма и спорта, а сам фонд курировался Министерством культуры и спорта РК.",
+      "checked": {
+        "on": "2026-12-19",
+        "by": "Spawn (Hermes, model glm-5.3-flash-uncensored-fp8, run by @BigBossRabbit)"
+      }
+    }
+  ],
   "reviewed": false
 }
