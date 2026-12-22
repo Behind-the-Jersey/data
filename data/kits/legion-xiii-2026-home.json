@@ -12,14 +12,14 @@
       "sponsorId": "callaway",
       "placement": "partner",
       "source": {
-        "name": "LIV Golf: Callaway Golf announces new equipment partnership with Rahm and Legion XIII",
-        "date": "2025-03",
-        "url": "https://www.livgolf.com/news/callaway-golf-new-equipment-partnership-jon-rahm-legion-xiii",
-        "note": "All six team-page partners: Callaway, Greyson, Openbank, Rolex, New Era, SowaYoga. This announcement has no full date on the page ('19 months ago' when fetched 2026-10-03); AmateurGolf.com dated the same announcement 2025-03-08.",
+        "name": "LIV Golf: Callaway Golf announces new equipment partnership with Rahm and Legion XIII (Wayback capture 2026-04-16)",
+        "date": "2025-03-05",
+        "url": "http://web.archive.org/web/20260416031312/https://www.livgolf.com/news/callaway-golf-new-equipment-partnership-jon-rahm-legion-xiii",
+        "note": "All six team-page partners: Callaway, Greyson, Openbank, Rolex, New Era, SowaYoga. Live livgolf.com news page now 404s (site rebuilt); the Wayback capture shows the byline 'Mar 5, 2025 - 11:00 PM'.",
         "quote": "announced a new equipment partnership with Jon Rahm and his LIV Golf team Legion XIII",
         "checked": {
-          "on": "2026-10-03",
-          "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          "on": "2026-12-22",
+          "by": "BigBossRabbit"
         }
       }
     },
@@ -56,24 +56,24 @@
       "sponsorId": "rolex",
       "placement": "partner",
       "source": {
-        "name": "LIV Golf - Legion XIII team page",
-        "date": "2026-09-25",
-        "url": "https://www.livgolf.com/legion-xiii",
-        "note": "Rolex logo in the team page's partner bar (logo image only, so no quotable text). Jon Rahm is a Rolex Testimonee since 2016: rolex.com/en-us/rolex-family/golf/jon-rahm."
+        "name": "LIV Golf - Legion XIII team page (Wayback capture 2026-10-20)",
+        "date": "2026-10-20",
+        "url": "http://web.archive.org/web/20261020043145/https://www.livgolf.com/legion-xiii",
+        "note": "Rolex logo in the team page's partner bar (logo image only, so no quotable text). Live livgolf.com/legion-xiii now 404s; partner bar preserved in the Wayback capture of 2026-10-20. Jon Rahm is a Rolex Testimonee since 2016: rolex.com/en-us/rolex-family/golf/jon-rahm."
       }
     },
     {
       "sponsorId": "new-era",
       "placement": "partner",
       "source": {
-        "name": "LIV Golf: New Era Cap and LIV Golf announce multi-year partnership",
-        "date": "2024-04",
-        "url": "https://www.livgolf.com/news/new-era-cap-and-liv-golf-announce-multi-year-partnership",
-        "note": "No full date on the page; Sportcal dated the announcement 2024-04-17. League-wide deal; New Era appears on the Legion XIII team page partner bar.",
+        "name": "LIV Golf: New Era Cap and LIV Golf announce multi-year partnership (Wayback capture 2024-08-15)",
+        "date": "2024-04-16",
+        "url": "http://web.archive.org/web/20240815121636/https://www.livgolf.com/news/new-era-cap-and-liv-golf-announce-multi-year-partnership",
+        "note": "Live livgolf.com news page now 404s (site rebuilt); the Wayback capture shows the byline 'Apr 16 2024'. League-wide deal; New Era appears on the Legion XIII team page partner bar.",
         "quote": "today announced a multi-year partnership in which New Era Cap will become the Official Cap of the LIV Golf League",
         "checked": {
-          "on": "2026-10-03",
-          "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          "on": "2026-12-22",
+          "by": "BigBossRabbit"
         }
       }
     },
@@ -81,10 +81,10 @@
       "sponsorId": "sowayoga",
       "placement": "partner",
       "source": {
-        "name": "LIV Golf - Legion XIII team page",
-        "date": "2026-09-25",
-        "url": "https://www.livgolf.com/legion-xiii",
-        "note": "'SowaYoga logo' image only in the partner bar, no quotable text; the logo links to showabygenuinepartseurope.com, a Spanish motorcycle-parts shop. The company could not be identified (see sponsors/sowayoga.json)."
+        "name": "LIV Golf - Legion XIII team page (Wayback capture 2026-10-20)",
+        "date": "2026-10-20",
+        "url": "http://web.archive.org/web/20261020043145/https://www.livgolf.com/legion-xiii",
+        "note": "'SowaYoga logo' image only in the partner bar, no quotable text; the logo links to showabygenuinepartseurope.com, a Spanish motorcycle-parts shop. Live livgolf.com/legion-xiii now 404s; partner bar preserved in the Wayback capture of 2026-10-20. The company could not be identified (see sponsors/sowayoga.json)."
       }
     }
   ],
