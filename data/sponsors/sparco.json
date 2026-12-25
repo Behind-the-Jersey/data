@@ -1,12 +1,16 @@
 {
   "id": "sparco",
   "name": "Sparco",
-  "ownerId": null,
-  "ownership": null,
-  "tier": "unrated",
-  "status": "unrated",
-  "verdict": null,
-  "claimIds": [],
-  "aliases": [],
-  "note": "Italian racewear and equipment maker (Sparco S.p.A., since 1977, per the Hyundai Motorsport partners page). Listed under Technical Partners for Genesis Magma Racing on the Hyundai Motorsport partners page (2026). Current ownership not verified in openable sources."
+  "ownerId": "aldino-bellazzini",
+  "ownership": "owned",
+  "tier": "none",
+  "status": "rated",
+  "verdict": "Majority-owned and run by the Italian entrepreneur Aldino Bellazzini since 2009. Nothing found.",
+  "claimIds": [
+    "sparco-bellazzini-ownership"
+  ],
+  "aliases": [
+    "Sparco S.p.A."
+  ],
+  "note": "Official technical partner of Team Peugeot TotalEnergies (harnesses, racewear, pit-crew kit; peugeot-sport.com partner page). Listed under Technical Partners for Genesis Magma Racing on the Hyundai Motorsport partners page (2026). Owner chain checked: majority shareholder Aldino Bellazzini (Il Dossier, 2026-01-13). No human-rights finding found."
 }
