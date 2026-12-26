@@ -2,6 +2,36 @@
   "clubId": "dallas-mavericks",
   "channels": [
     {
+      "type": "email",
+      "value": "mavsfoundation@dallasmavs.com",
+      "label": "Mavs Foundation",
+      "source": {
+        "name": "Dallas Mavericks: Mavs Foundation contact",
+        "url": "https://www.nba.com/mavs/community/dallas-mavericks-foundation",
+        "date": "2026-10-01",
+        "quote": "Mavs Foundation 1333 N. Stemmons Freeway Ste. 150 Dallas, Texas 75207 (214) 747-6287 mavsfoundation@dallasmavs.com",
+        "checked": {
+          "on": "2026-10-01",
+          "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+        }
+      }
+    },
+    {
+      "type": "website",
+      "value": "https://www.nba.com/mavs/frequently-asked-questions",
+      "label": "Fan FAQ and general team contact number",
+      "source": {
+        "name": "Dallas Mavericks: Frequently Asked Questions (undated; accessed 2026-10-24)",
+        "url": "https://www.nba.com/mavs/frequently-asked-questions",
+        "date": "",
+        "quote": "Dallas Mavericks - 214.747.MAVS",
+        "checked": {
+          "on": "2026-10-24",
+          "by": "BigBossRabbit"
+        }
+      }
+    },
+    {
       "type": "x",
       "value": "@dallasmavs",
       "source": {
@@ -20,5 +50,5 @@
       }
     }
   ],
-  "lastChecked": "2026-09-24"
+  "lastChecked": "2026-10-24"
 }
