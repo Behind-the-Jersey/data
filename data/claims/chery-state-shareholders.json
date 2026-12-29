@@ -15,5 +15,18 @@
       "by": "claude-review-282"
     }
   },
+  "additionalSources": [
+    {
+      "name": "Chery Automobile Co., Ltd. — 2025 Annual Report (HKEX filing, 2026-04-02)",
+      "date": "2026-04-02",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0402/2026040203392.pdf",
+      "quote": "Wuhu Investment Holding is owned as to 95.59% by Wuhu SASAC and as to 4.41% by Anhui Provincial Department of Finance.",
+      "note": "Audited 2025 annual report, p.54, shareholders' interests note (3). A separate statutory filing from the 2025-09-17 prospectus that restates the identical ownership split post-listing. Independence caveat: both documents are company disclosures via HKEX, not two publishers.",
+      "checked": {
+        "on": "2026-12-29",
+        "by": "BigBossRabbit"
+      }
+    }
+  ],
   "reviewed": false
 }
