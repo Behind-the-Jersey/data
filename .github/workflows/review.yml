@@ -93,7 +93,10 @@ jobs:
       - name: Install opencode
         if: steps.collect.outputs.run == 'true'
         shell: bash
-        run: curl -fsSL https://opencode.ai/install | bash
+        # Pinned to 1.19.6 (issue #1295): opencode 2.x shipped 17-18 Dec 2026 broke
+        # `opencode github run` ("Unexpected positional argument: run"), failing every
+        # review in ~2s. Unpin once upstream restores the 1.x contract.
+        run: curl -fsSL https://opencode.ai/install | bash -s -- -v 1.19.6
       - name: Add opencode to PATH
         if: steps.collect.outputs.run == 'true'
         shell: bash
