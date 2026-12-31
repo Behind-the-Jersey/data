@@ -12,13 +12,59 @@
       "sponsorId": "prometeon",
       "placement": "front",
       "source": {
-        "name": "Parma Calcio 1913",
-        "date": "2025-10-30",
-        "url": "https://www.parmacalcio1913.com/en/main-news/prometeon-and-parma-calcio-together-on-the-pitch-again/"
+        "name": "Football Kit Archive, Parma Calcio 2026-27 Home Kit",
+        "date": "2026-06-05",
+        "url": "https://www.footballkitarchive.com/parma-calcio-2026-27-home-kit-487285/",
+        "quote": "The Parma Calcio 2026-27 home kit by Puma, featuring Prometeon as the sponsor, was released on June 5, 2026.",
+        "checked": { "on": "2026-12-31", "by": "BigBossRabbit" }
+      }
+    },
+    {
+      "sponsorId": "admiralbet-news",
+      "placement": "partner",
+      "source": {
+        "name": "Parma Calcio 1913, Parma Calcio and Puma unveil the new 2026/27 home kit",
+        "date": "2026-06-05",
+        "url": "https://www.parmacalcio1913.com/en/main-news/parma-calcio-e-puma-presentano-il-nuovo-home-kit-2026-2027-alluniversita-di-parma/",
+        "quote": "The Men's First Team shirt will carry the logos of Prometeon, AdmiralBet.news, Crédit Agricole and Moby, continuing partnerships already established in previous seasons.",
+        "checked": { "on": "2026-12-31", "by": "BigBossRabbit" }
+      }
+    },
+    {
+      "sponsorId": "credit-agricole",
+      "placement": "partner",
+      "source": {
+        "name": "Parma Calcio 1913, Parma Calcio and Puma unveil the new 2026/27 home kit",
+        "date": "2026-06-05",
+        "url": "https://www.parmacalcio1913.com/en/main-news/parma-calcio-e-puma-presentano-il-nuovo-home-kit-2026-2027-alluniversita-di-parma/",
+        "quote": "The Men's First Team shirt will carry the logos of Prometeon, AdmiralBet.news, Crédit Agricole and Moby, continuing partnerships already established in previous seasons.",
+        "checked": { "on": "2026-12-31", "by": "BigBossRabbit" }
+      }
+    },
+    {
+      "sponsorId": "moby",
+      "placement": "partner",
+      "source": {
+        "name": "Parma Calcio 1913, Parma Calcio and Puma unveil the new 2026/27 home kit",
+        "date": "2026-06-05",
+        "url": "https://www.parmacalcio1913.com/en/main-news/parma-calcio-e-puma-presentano-il-nuovo-home-kit-2026-2027-alluniversita-di-parma/",
+        "quote": "The Men's First Team shirt will carry the logos of Prometeon, AdmiralBet.news, Crédit Agricole and Moby, continuing partnerships already established in previous seasons.",
+        "checked": { "on": "2026-12-31", "by": "BigBossRabbit" }
+      }
+    },
+    {
+      "sponsorId": "puma",
+      "placement": "partner",
+      "source": {
+        "name": "Parma Calcio 1913, Parma Calcio and Puma unveil the new 2026/27 home kit",
+        "date": "2026-06-05",
+        "url": "https://www.parmacalcio1913.com/en/main-news/parma-calcio-e-puma-presentano-il-nuovo-home-kit-2026-2027-alluniversita-di-parma/",
+        "quote": "Parma Calcio and PUMA are proud to unveil the new Home Kit that will be worn by the men's, women's and youth teams during the 2026/27 season.",
+        "checked": { "on": "2026-12-31", "by": "BigBossRabbit" }
       }
     }
   ],
   "sponsorsComplete": false,
   "change": null,
-  "summary": "Prometeon is main sponsor; AdmiralBet.news also front of shirt."
+  "summary": "Puma-made 2026-27 home shirt; Prometeon confirmed front by Football Kit Archive and the club shop. The club's kit launch names AdmiralBet.news, Crédit Agricole and Moby on the Men's First Team shirt without stating exact positions, so they are encoded as partners and sponsorsComplete stays false."
 }
